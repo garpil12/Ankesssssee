@@ -26,11 +26,11 @@ BOT_TOKEN = os.environ.get(
     "BOT_TOKEN", "8653381098:AAFAkYTDKeubMzNy-Nb9J9Ufa-3s1Q9gyNU" 
 ) 
 BOT_ID = BOT_TOKEN.split(":")[0] 
-BOT_NAME = os.getenv("BOT_NAME", "Bot tester") 
+BOT_NAME = os.getenv("BOT_NAME", "Garfield Protect") 
 APP_VERSION = os.getenv("APP_VERSION", "v11.13.0-dev") 
 LOG_FILE_NAME = os.environ.get("LOG_FILE_NAME", "ankes") 
 LOG_GROUP_ID = int(os.environ.get("LOG_GROUP_ID", -1003802768398)) 
-BANNER_IMG_URL = os.environ.get("BANNER_IMG_URL", "https://ibb.co.com/LdpH6L5Y") 
+BANNER_IMG_URL = os.environ.get("BANNER_IMG_URL", "https://files.catbox.moe/06h4f2.jpg") 
 GEMINI_API = os.environ.get("GEMINI_API", "AQ.Ab8RN6KSqKNzLR-LuqTQJ3wswcSGQaEUwNIZ3jpNuc4M1FAokw") 
 SUPPORT_GROUP = os.environ.get("SUPPORT_GROUP", "garfsup") 
 UPDATES_CHANNEL = os.environ.get("UPDATES_CHANNEL", "storegarf") 
@@ -50,7 +50,7 @@ class CBOT:
     API_ID = int(os.getenv("API_ID", "31281523")) 
     API_HASH = os.getenv("API_HASH", "2092508e5193a359caf693f47fbcd36c") 
     BOT_TOKEN = os.getenv("BOT_TOKEN", "8441655379:AAHH4ueAGCz9DJ2yTjy8AGgBpU7dGD-3zhk") 
-    BOT_NAME = os.getenv("BOT_NAME", "GARFIELD ANKES") 
+    BOT_NAME = os.getenv("BOT_NAME", "Garfield Protect") 
     LOG_FILE_NAME = "ankes" 
     LOG_GROUP_ID = -1003802768398
     BANNER_IMG_URL = "https://ibb.co.com/LdpH6L5Y" 
